@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: red; 
+    font-size: 70px;       
+}
+h1 {
+    text-align: center;
+    color: white;
+}
+.cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.card {
+    width: 30%; 
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card p {
+    padding: 15px;
+    color: #cc3366;
+    font-weight: bold;
+    font-size: 18px; 
+    text-align: center;
+}
+
+/* CELULÁ  */
+@media (max-width: 480px) {
+    body {
+        font-size: 24px;         
+        background-color: green; 
+    }
+    .card {
+        width: 100%; 
+    }
+}
+/*  TABLETE  */
+@media (min-width: 481px) and (max-width: 768px) {
+    body {
+        font-size: 20px;        
+        background-color: blue;
+    }
+
+    .card {
+        width: 45%; 
+        margin: 10px auto;
+    }
+    
+    .cards {
+        justify-content: center;
+    }
+}
